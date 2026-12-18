@@ -4,4 +4,4 @@ public class Cat extends Feline {
     public String getSound() {
         return "Мяу";
     }
-}
+} // добавил чтобы залисть

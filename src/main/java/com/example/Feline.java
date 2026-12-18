@@ -11,4 +11,4 @@ public class Feline extends Animal implements Predator {
     public List<String> eatMeat() throws Exception {
         return getFood("Хищник");
     }
-}
+} // добавил чтобы залисть

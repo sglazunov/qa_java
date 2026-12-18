@@ -20,4 +20,4 @@ public class Alex extends Lion {
     public int getKittens() {
         return 0; // У Алекса нет львят
     }
-}
+} // добавил чтобы залисть

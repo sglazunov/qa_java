@@ -45,4 +45,4 @@ public class LionTest {
         Lion lion = new Lion("Самец", mockFeline);
         assertEquals(List.of("Мясо"), lion.getFood());
     }
-}
+} // добавил чтобы залисть
