@@ -25,5 +25,5 @@ public class AnimalTest {
             animal.getFood("Всеядное");
         });
         assertEquals("Неизвестный вид животного, используйте значение Травоядное или Хищник", exception.getMessage());
-    }
+    } // добавил чтобы залисть
 }

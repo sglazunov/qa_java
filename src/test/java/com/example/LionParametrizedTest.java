@@ -14,4 +14,4 @@ public class LionParametrizedTest {
         boolean expectedMane = sex.equals("Самец");
         assertEquals(expectedMane, lion.doesHaveMane());
     }
-}
+} // добавил чтобы залисть

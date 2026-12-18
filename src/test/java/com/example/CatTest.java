@@ -9,4 +9,4 @@ public class CatTest {
         Cat cat = new Cat();
         assertEquals("Мяу", cat.getSound());
     }
-}
+} // добавил чтобы залисть

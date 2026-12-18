@@ -17,4 +17,4 @@ public class FelineTest {
         List<String> food = feline.eatMeat();
         assertEquals(List.of("Животные", "Птицы", "Рыба"), food);
     }
-}
+} // добавил чтобы залисть
